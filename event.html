@@ -1,0 +1,19 @@
+<html>
+<head>
+<title>event listeners</title>
+</head>
+<body>
+<h2>CLICK THE BUTTON</h2>
+<button id="myButton">Click Me!</button>
+<p id="message"></p>
+<script>
+const button=document.getElementById("myButton");
+const message=document.getElementById("message");
+button.addEventListener("click",function()
+{
+message.textContent="output on console";
+console.log("on console");
+});
+</script>
+</body>
+</html>

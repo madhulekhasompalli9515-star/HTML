@@ -1,0 +1,25 @@
+<html>
+<head>
+<title>click events</title>
+</head>
+<body>
+<h2>choose an option</h2>
+<button id="btn1">Button1</button>
+<button id="btn2">Button2</button>
+<button id="btn3">Button3</button>
+<p id="output"></p>
+<script>
+const output=document.getElementById("output");
+function handleclick()
+{
+const clickedbutton=event.target.id;
+output.textContent=`${clickedbutton} was clicked!`;
+console.log(`clicked ${clickedbutton}`);
+}
+document.getElementById("btn1").addEventListener("click",handleclick);
+document.getElementById("btn2").addEventListener("click",handleclick);
+document.getElementById("btn3").addEventListener("click",handleclick);
+</script>
+</body>
+</html>
+
